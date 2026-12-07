@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Photo Galleries - Circle Masters Flying club</title>
+<meta content="Circle Masters Flying club" property="og:site_name"/>
+<meta content="Photo Galleries" property="og:title"/>
+<meta content="Circle Masters Flying club Photo Galleries" property="og:description"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<style id="global-layout-styles">body { max-width: 1200px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }</style>
+<link rel="stylesheet" href="gallery.css">
+<style>
+.wsite-header-section { min-height: 400px; display: flex; flex-direction: column; justify-content: flex-end; }
+.wsite-section-bg-image { background-size: cover; background-position: center; }
+</style>
+</head>
+<body class="header-page wsite-page-galleries sticky-nav-off full-width-on header-scroll-animate-off">
+<div class="wrapper">
+  <div class="simple-nav">
+    <style>
+    .simple-nav { padding: 10px; background: #222; margin-bottom: 20px; font-family: sans-serif; position: relative; z-index: 1000; }
+    .simple-nav ul { list-style: none; margin: 0; padding: 0; }
+    .simple-nav > ul { display: flex; flex-wrap: wrap; gap: 5px; }
+    .simple-nav li { position: relative; }
+    .simple-nav a { display: block; padding: 12px 20px; color: #ddd; text-decoration: none; border-radius: 4px; transition: background 0.2s; }
+    .simple-nav a:hover { background: #444; color: #fff; }
+    .simple-nav ul ul { display: none; position: absolute; top: 100%; left: 0; background: #333; min-width: 220px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); border-radius: 0 0 4px 4px; overflow: hidden; padding: 0; }
+    .simple-nav li:hover > ul { display: block; }
+    .simple-nav ul ul li { width: 100%; border-bottom: 1px solid #444; }
+    .simple-nav ul ul li:last-child { border-bottom: none; }
+    .simple-nav ul ul a { padding: 12px 20px; border-radius: 0; }
+    </style>
+    <ul>
+      <li><a href="../">Home</a></li>
+      <li><a href="#">Club Info ▾</a>
+        <ul>
+          <li><a href="../about-the-club.html">About the Club</a></li>
+          <li><a href="../membership-and-contact-information.html">Membership &amp; Contact</a></li>
+          <li><a href="../administration.html">Administration</a></li>
+          <li><a href="../awards.html">Awards</a></li>
+          <li><a href="../privacy_policy.html">Privacy Policy</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Locations &amp; Meetings ▾</a>
+        <ul>
+          <li><a href="../flying-location.html">Flying Location</a></li>
+          <li><a href="../dan-tetzlaff-flying-field-dedication.html">Dan Tetzlaff Field Dedication</a></li>
+          <li><a href="../club-meetings.html">Club Meetings</a></li>
+          <li><a href="../meetings.html">Meetings</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Control Line Links &amp; Plans ▾</a>
+        <ul>
+          <li><a href="../control-line-overview.html">Control Line Overview</a></li>
+          <li><a href="../getting-started.html">Getting Started</a></li>
+          <li><a href="http://en.wikipedia.org/wiki/Control_line">Wikipedia Page</a></li>
+          <li><a href="http://brodak.com/tutorials/">Tutorials From Brodak</a></li>
+          <li><a href="../plans/plans-page.html">Plans Page</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Special ▾</a>
+        <ul>
+          <li><a href="../kidventure.html">EAA Kidventure</a></li>
+          <li><a href="../pictures-videos.html">Pictures &amp; Videos</a></li>
+          <li><a href="galleries.html">Photo Galleries</a></li>
+          <li><a href="../daves-blog.html">Dave's Blog</a></li>
+          <li><a href="../chriss-blog.html">Chris's Blog</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <div class="banner-wrap">
+    <div class="wsite-elements wsite-not-footer wsite-header-elements">
+      <div class="wsite-section-wrap">
+        <div class="wsite-section wsite-header-section wsite-section-bg-image" style='height: 400px;vertical-align: middle;background-image: url("../media/gallery_model_4.jpg");background-repeat: no-repeat;background-position: center;background-size: cover;'>
+          <div class="wsite-section-content">
+            <div class="container">
+              <div class="banner">
+                <div class="wsite-section-elements">
+                  <h2 class="wsite-content-title" style="text-align:center;">Photo Galleries<br/></h2>
+                  <p style="text-align:center; color: white;">Click on a gallery to view the slideshow</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-wrap">
+    <div class="wsite-elements wsite-not-footer" id="wsite-content">
+      <div class="wsite-section-wrap">
+        <div class="wsite-section wsite-body-section wsite-background-3">
+          <div class="wsite-section-content">
+            <div class="gallery-container">
+              <div id="galleries-grid" class="galleries-grid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-wrap"></div>
+</div>
+
+<script src="gallery.js"></script>
+<script>
+  // Load galleries from configuration
+  document.addEventListener('DOMContentLoaded', function() {
+    galleryManager.loadGalleries('galleries-config.json', 'galleries-grid');
+  });
+</script>
+</body>
+</html>

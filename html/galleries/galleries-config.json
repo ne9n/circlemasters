@@ -1,0 +1,69 @@
+{
+  "galleries": [
+    {
+      "title": "Flying Events 2024",
+      "description": "Photos from our club flying events and competitions throughout 2024",
+      "isExternal": false,
+      "thumbnailUrl": "sample-images/flying-event-thumbnail.jpg",
+      "media": [
+        {
+          "src": "sample-images/flying-event-1.jpg",
+          "alt": "Club members flying at the field",
+          "type": "image"
+        },
+        {
+          "src": "sample-images/flying-event-2.jpg",
+          "alt": "RC airplane in flight",
+          "type": "image"
+        },
+        {
+          "src": "sample-images/flying-event-3.jpg",
+          "alt": "Competition scoring",
+          "type": "image"
+        }
+      ],
+      "options": {
+        "autoplay": false,
+        "autoplayDelay": 5000,
+        "showCounter": true,
+        "showDots": true
+      }
+    },
+    {
+      "title": "Building Contest 2024",
+      "description": "Photos of model aircraft built during our annual building contest",
+      "isExternal": false,
+      "thumbnailUrl": "sample-images/building-contest-thumbnail.jpg",
+      "media": [
+        {
+          "src": "sample-images/model-1.jpg",
+          "alt": "Built model airplane",
+          "type": "image"
+        },
+        {
+          "src": "sample-images/model-2.jpg",
+          "alt": "Detail of wing construction",
+          "type": "image"
+        },
+        {
+          "src": "sample-images/model-3.jpg",
+          "alt": "Award-winning model",
+          "type": "image"
+        }
+      ],
+      "options": {
+        "autoplay": false,
+        "autoplayDelay": 5000,
+        "showCounter": true,
+        "showDots": true
+      }
+    },
+    {
+      "title": "EAA Kidventure Program",
+      "description": "Photos from our youth education program introducing kids to model aviation",
+      "isExternal": true,
+      "url": "https://example.com/kidventure-gallery",
+      "thumbnailUrl": "sample-images/kidventure-thumbnail.jpg"
+    }
+  ]
+}
