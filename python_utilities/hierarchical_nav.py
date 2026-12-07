@@ -73,6 +73,7 @@ hierarchy = [
         ("Steam Show", "./steam-show.html"),
         ("MECA", "./meca.html"),
         ("Pictures & Videos", "./pictures-videos.html"),
+        ("New Galleries", "./galleries/galleries.html"),
         ("Videos", "./videos.html"),
         ("Dave's Blog", "./daves-blog.html"),
         ("Chris's Blog", "./chriss-blog.html")
