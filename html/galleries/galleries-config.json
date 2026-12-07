@@ -1,24 +1,133 @@
 {
   "galleries": [
     {
-      "title": "Flying Events 2024",
-      "description": "Photos from our club flying events and competitions throughout 2024",
+      "title": "Contest last time",
+      "description": "stunt scale combat",
       "isExternal": false,
-      "thumbnailUrl": "sample-images/flying-event-thumbnail.jpg",
+      "thumbnailUrl": "contest/Chicago Scale Pilot.JPG",
       "media": [
         {
-          "src": "sample-images/flying-event-1.jpg",
-          "alt": "Club members flying at the field",
+          "src": "contest/Chicago Scale Pilot.JPG",
+          "alt": "A pilot flies a blue control-line scale model airplane over the pavement",
           "type": "image"
         },
         {
-          "src": "sample-images/flying-event-2.jpg",
-          "alt": "RC airplane in flight",
+          "src": "contest/Chris and Sig Banshee.jpg",
+          "alt": "Chris flies a blue and yellow Sig Banshee model airplane upside down",
           "type": "image"
         },
         {
-          "src": "sample-images/flying-event-3.jpg",
-          "alt": "Competition scoring",
+          "src": "contest/Dave and Chicago Pilot.JPG",
+          "alt": "Dave and a fellow pilot prepare a small model airplane on the grass",
+          "type": "image"
+        },
+        {
+          "src": "contest/Gene Dennis Chris.jpg",
+          "alt": "Gene, Dennis, and Chris talk together on the flying field",
+          "type": "image"
+        },
+        {
+          "src": "contest/Mike and Pete Judging.jpg",
+          "alt": "Mike and Pete sit with clipboards while judging flights",
+          "type": "image"
+        },
+        {
+          "src": "contest/Mike and Pete.jpg",
+          "alt": "Mike and Pete talk with another participant beside model airplanes",
+          "type": "image"
+        },
+        {
+          "src": "contest/Mike Schmidt.jpg",
+          "alt": "Mike Schmidt talks with another participant beside model airplanes",
+          "type": "image"
+        },
+        {
+          "src": "contest/Preping For Battle.JPG",
+          "alt": "Participants prepare control-line model airplanes on the grass",
+          "type": "image"
+        },
+        {
+          "src": "contest/Then My Dick Exploded!.JPG",
+          "alt": "Two participants talk beside a white model airplane on the pavement",
+          "type": "image"
+        }
+      ],
+      "options": {
+        "autoplay": false,
+        "autoplayDelay": 5000,
+        "showCounter": true,
+        "showDots": true
+      }
+    },
+    {
+      "title": "Miscellaneous Photos",
+      "description": "Photos of club members, model airplanes, and flying events",
+      "isExternal": false,
+      "thumbnailUrl": "mics_pics/IMG_5982.jpg",
+      "media": [
+        {
+          "src": "mics_pics/DaveAtMakersFaire110324.jpg",
+          "alt": "Dave flies a red Eagle 1 airplane outdoors at the Maker Faire",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/DennisWayneDon.jpg",
+          "alt": "Club members Judging at the stunt contest  tent",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/DSC_2014.JPG",
+          "alt": "Cheese head relaxing ",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/DSC_2056.JPG",
+          "alt": "A group poses behind a lineup of model airplanes on the grass",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/IMG_5614.JPG",
+          "alt": "Chris flyingh his helcat at EAA flightfest ",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/IMG_5982.jpg",
+          "alt": "Two participants talk beside a white model airplane on the pavement",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/JerryBobbsLastFlight.jpg",
+          "alt": "Jerry Bobbs one of his last flights",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/Lens Cub.jpg",
+          "alt": "Len kneels beside his great yellow Cub model airplane on the grass",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/Picture 166.jpg",
+          "alt": "Dave holds Joe Connely's airplaen while Joe filpps ",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/Picture 175.jpg",
+          "alt": "Chris tunes his vecoor whil Dave holds",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/Picture 182.jpg",
+          "alt": "Vector ",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/Picture 188.jpg",
+          "alt": "Vector wingover",
+          "type": "image"
+        },
+        {
+          "src": "mics_pics/Picture 191a.jpg",
+          "alt": "Because I was inverted",
           "type": "image"
         }
       ],

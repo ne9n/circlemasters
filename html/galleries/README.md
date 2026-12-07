@@ -18,6 +18,7 @@ galleries/
 ├── galleries.html           # Main galleries page
 ├── gallery.css              # Styling for galleries and slideshows
 ├── gallery.js               # Gallery manager JavaScript
+├── update-gallery.js        # Add image files to an existing gallery
 ├── galleries-config.json    # Gallery configuration (edit this!)
 ├── README.md               # This file
 └── sample-images/          # Folder for your images (create as needed)
@@ -197,7 +198,15 @@ Edit `galleries-config.json` to add, remove, or modify galleries.
 
 1. Create a folder inside `galleries/` for your images (e.g., `sample-images/`)
 2. Upload your image files to this folder
-3. Update `galleries-config.json` with the correct paths
+3. Add the gallery to `galleries-config.json`, then add image paths manually or run the script below
+
+With [Node.js](https://nodejs.org/) installed, run this from the repository root:
+
+```powershell
+node html\galleries\update-gallery.js "sample-images" "2024 Club Fly-In"
+```
+
+Replace the folder name and title with your own. The folder must be inside `galleries/`, and the title must match exactly one existing local gallery with a `media` array. The script adds supported images directly in the folder (including any thumbnail), leaving existing media unchanged. It does not remove entries for deleted files; rerunning it adds only missing files. Review the filename-based alt text and make it descriptive.
 
 ### File Paths
 

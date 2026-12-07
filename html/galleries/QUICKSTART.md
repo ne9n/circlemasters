@@ -49,8 +49,15 @@ Your gallery will appear on the galleries page automatically. No other files to 
 
 ### Add More Photos to Existing Gallery
 1. Upload images to the gallery folder
-2. Add entries to the `media` array in `galleries-config.json`
-3. Save and refresh the page
+2. With [Node.js](https://nodejs.org/) installed, run this from the repository root, replacing the folder and title with your own:
+   ```powershell
+   node html\galleries\update-gallery.js "my-event-photos" "My Event Photos"
+   ```
+3. Review the generated alt text in `galleries-config.json`, then refresh the page
+
+The gallery must already exist in the configuration, and the folder must be inside `galleries/`. The script adds JPG, JPEG, PNG, GIF, WebP, and SVG files directly in that folder, including the thumbnail if it is there. It preserves existing media and does not add duplicates or remove entries for deleted files. Run it again whenever you add photos.
+
+You can still add entries to the `media` array manually if you prefer.
 
 ### Add External Link Gallery
 ```json
