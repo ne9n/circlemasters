@@ -139,26 +139,32 @@
       }
     },
     {
-      "title": "Building Contest 2024",
-      "description": "Photos of model aircraft built during our annual building contest",
-      "isExternal": false,
-      "thumbnailUrl": "sample-images/building-contest-thumbnail.jpg",
+      "title": "Town of Lisbon 2019 historic days",
+      "description": "Fun fly town of lisbon crash centreal ",
+      "isExternal": ,
+      "thumbnailUrl": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipPDaGYx2E6kQPUyMImiA3pDDOIIz4nI3ji0gIjg",
       "media": [
         {
-          "src": "sample-images/model-1.jpg",
-          "alt": "Built model airplane",
+          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipMS2Yqk7PL8tVse16E6HxFG10ilar5BG_-LJ0v4",
+          "alt": "Pitts",
           "type": "image"
         },
         {
-          "src": "sample-images/model-2.jpg",
-          "alt": "Detail of wing construction",
+          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipOX59GcXZNUjVuFARlxn2RCN5TPBnm3lcdRwySB",
+          "alt": "Jason and Ryan",
           "type": "image"
         },
         {
-          "src": "sample-images/model-3.jpg",
-          "alt": "Award-winning model",
+          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipNXK2WMHszGWW6ID_NBc53TtA05mOCRGXXD2bd1",
+          "alt": "Ouch",
           "type": "image"
         }
+        {
+          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipPbH4j9oUt_2D-4o9jdMHXEeH6r2GnwTUii0_Df",
+          "alt": "Dennis and Greandaugher ",
+          "type": "image"
+        }
+
       ],
       "options": {
         "autoplay": false,
