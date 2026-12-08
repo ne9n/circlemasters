@@ -139,39 +139,11 @@
       }
     },
     {
-      "title": "Town of Lisbon 2019 historic days",
-      "description": "Fun fly town of lisbon crash centreal ",
-      "isExternal": false,
-      "thumbnailUrl": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipPDaGYx2E6kQPUyMImiA3pDDOIIz4nI3ji0gIjg",
-      "media": [
-        {
-          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipMS2Yqk7PL8tVse16E6HxFG10ilar5BG_-LJ0v4",
-          "alt": "Pitts",
-          "type": "image"
-        },
-        {
-          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipOX59GcXZNUjVuFARlxn2RCN5TPBnm3lcdRwySB",
-          "alt": "Jason and Ryan",
-          "type": "image"
-        },
-        {
-          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipNXK2WMHszGWW6ID_NBc53TtA05mOCRGXXD2bd1",
-          "alt": "Ouch",
-          "type": "image"
-        },
-        {
-          "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipPbH4j9oUt_2D-4o9jdMHXEeH6r2GnwTUii0_Df",
-          "alt": "Dennis and Greandaugher ",
-          "type": "image"
-        }
-
-      ],
-      "options": {
-        "autoplay": false,
-        "autoplayDelay": 5000,
-        "showCounter": true,
-        "showDots": true
-      }
+      "title": "Town of Lisbon Historic Days 2013",
+      "description": "Photos from the Town of Lisbon fun fly",
+      "isExternal": true,
+      "url": "https://photos.app.goo.gl/nK8Ncg6efYagGcAb9",
+      "thumbnailUrl": "../media/863828_orig.jpg"
     },
     {
       "title": "EAA Kidventure Program",
