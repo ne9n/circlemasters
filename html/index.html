@@ -17,6 +17,10 @@
 .galleryImageHolder { height: auto !important; padding: 0 !important; width: 100% !important; }
 .galleryInnerImageHolder { position: relative !important; }
 .galleryImage { position: relative !important; top: auto !important; left: auto !important; width: 100% !important; max-width: 100%; display: block; margin: 0 auto; }
+.breaking-news { margin: 20px auto 0; padding: 20px; border-left: 5px solid #0066cc; background: #f0f6fc; }
+.breaking-news h2 { margin: 0 0 10px; }
+.breaking-news ul { margin: 0; padding-left: 20px; }
+.breaking-news li { margin: 8px 0; white-space: pre-wrap; }
 </style>
 </head>
 <body class="splash-page wsite-page-index sticky-nav-off full-width-on header-scroll-animate-off"><div class="wrapper">
@@ -54,6 +58,11 @@
 </div>
 </div>
 <div class="main-wrap"><div class="wsite-elements wsite-not-footer" id="wsite-content">
+<section class="breaking-news" aria-labelledby="breaking-news-title">
+<h2 id="breaking-news-title">Breaking News</h2>
+<div id="breaking-news-content" aria-live="polite">Loading breaking news...</div>
+<noscript>Enable JavaScript to see the latest news.</noscript>
+</section>
 <div class="gallery-container">
 <h1 style="text-align:center;">Club Photo Galleries</h1>
 <div id="galleries-grid" class="galleries-grid"></div>
@@ -66,6 +75,7 @@
 </div>
 <div style="display:none"><span id="wsite-title">Circle Masters Flying club</span></div>
 <div id="customer-accounts-app"></div>
+<script src="./news.js"></script>
 <script src="./galleries/gallery.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
