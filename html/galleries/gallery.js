@@ -183,7 +183,28 @@ class GalleryManager {
   loadGalleries(configUrl, containerId) {
     fetch(configUrl)
       .then(response => response.json())
-      .then(config => this.renderGalleries(config, containerId))
+      .then(config => {
+        const configBaseUrl = new URL(configUrl, window.location.href);
+        const galleriesBaseUrl = new URL('./', configBaseUrl);
+
+        config.galleries.forEach(gallery => {
+          if (gallery.thumbnailUrl && !/^https?:\/\//i.test(gallery.thumbnailUrl)) {
+            gallery.thumbnailUrl = new URL(gallery.thumbnailUrl, galleriesBaseUrl).href;
+          }
+          if (gallery.url && !/^https?:\/\//i.test(gallery.url)) {
+            gallery.url = new URL(gallery.url, galleriesBaseUrl).href;
+          }
+          if (gallery.media) {
+            gallery.media.forEach(item => {
+              if (!/^https?:\/\//i.test(item.src)) {
+                item.src = new URL(item.src, galleriesBaseUrl).href;
+              }
+            });
+          }
+        });
+
+        this.renderGalleries(config, containerId);
+      })
       .catch(error => console.error('Error loading galleries:', error));
   }
 

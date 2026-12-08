@@ -141,7 +141,7 @@
     {
       "title": "Town of Lisbon 2019 historic days",
       "description": "Fun fly town of lisbon crash centreal ",
-      "isExternal": ,
+      "isExternal": false,
       "thumbnailUrl": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipPDaGYx2E6kQPUyMImiA3pDDOIIz4nI3ji0gIjg",
       "media": [
         {
@@ -158,7 +158,7 @@
           "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipNXK2WMHszGWW6ID_NBc53TtA05mOCRGXXD2bd1",
           "alt": "Ouch",
           "type": "image"
-        }
+        },
         {
           "src": "https://photos.google.com/album/AF1QipM7Fq5coePo7ZaFJM-P2ZY3r6DggKgOSmKFS5uY/photo/AF1QipPbH4j9oUt_2D-4o9jdMHXEeH6r2GnwTUii0_Df",
           "alt": "Dennis and Greandaugher ",
@@ -177,8 +177,8 @@
       "title": "EAA Kidventure Program",
       "description": "Photos from our youth education program introducing kids to model aviation",
       "isExternal": true,
-      "url": "https://example.com/kidventure-gallery",
-      "thumbnailUrl": "sample-images/kidventure-thumbnail.jpg"
+      "url": "../kidventure.html",
+      "thumbnailUrl": "../media/gallery_model_4.jpg"
     }
   ]
 }

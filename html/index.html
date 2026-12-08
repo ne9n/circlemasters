@@ -11,6 +11,7 @@
 <meta content="Control Line Model Airplane, Stunt, CL, U-Control, F2d, F2a, F2b,F2c AMA, milwaukee, Kidventure" name="keywords"/>
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="stylesheet" href="./galleries/gallery.css"/>
 <style id="global-layout-styles">body { max-width: 1200px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }</style>
 <style>
 .wsite-header-section { min-height: 400px; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -56,6 +57,11 @@
 </div>
 </div>
 <div class="main-wrap"><div class="wsite-elements wsite-not-footer" id="wsite-content">
+<div class="gallery-container">
+<h1 style="text-align:center;">Club Photo Galleries</h1>
+<div id="galleries-grid" class="galleries-grid"></div>
+<p style="text-align:center;"><a class="gallery-link" href="./galleries/galleries.html">View the full gallery page</a></p>
+</div>
 </div>
 </div>
 <div class="footer-wrap">
@@ -63,5 +69,11 @@
 </div>
 <div style="display:none"><span id="wsite-title">Circle Masters Flying club</span></div>
 <div id="customer-accounts-app"></div>
+<script src="./galleries/gallery.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  galleryManager.loadGalleries('./galleries/galleries-config.json', 'galleries-grid');
+});
+</script>
 </body>
 </html>
