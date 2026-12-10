@@ -12,6 +12,7 @@ async function renderNews(response) {
     replaceChildren(child) { this.child = child; }
   };
   const errors = [];
+  const requests = [];
   const context = {
     document: {
       getElementById() { return container; },
@@ -19,22 +20,26 @@ async function renderNews(response) {
         return { tag, children: [], appendChild(child) { this.children.push(child); } };
       }
     },
-    fetch: async () => response,
+    fetch: async (url, options) => {
+      requests.push({ url, cache: options.cache });
+      return response;
+    },
     console: { error: (...args) => errors.push(args) }
   };
   vm.runInNewContext(script, context);
   await new Promise(resolve => setImmediate(resolve));
-  return { container, errors };
+  return { container, errors, requests };
 }
 
 test('displays announcements as text in their configured order', async () => {
-  const { container, errors } = await renderNews({
+  const { container, errors, requests } = await renderNews({
     ok: true,
-    json: async () => ({ announcements: ['Meeting on Saturday', '<b>Field open</b>'] })
+    json: async () => ({ announcements: ['Meeting on Saturday', '<b>Field open</b>\nSunday'] })
   });
   assert.equal(container.child.tag, 'ul');
   assert.deepEqual(container.child.children.map(item => item.textContent),
-    ['Meeting on Saturday', '<b>Field open</b>']);
+    ['Meeting on Saturday', '<b>Field open</b>\nSunday']);
+  assert.deepEqual(requests, [{ url: './news.json', cache: 'no-cache' }]);
   assert.equal(errors.length, 0);
 });
 

@@ -2,7 +2,7 @@ async function loadBreakingNews() {
   const container = document.getElementById('breaking-news-content');
 
   try {
-    const response = await fetch('./news.json');
+    const response = await fetch('./news.json', { cache: 'no-cache' });
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
