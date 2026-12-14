@@ -1,0 +1,10 @@
+{
+  "routing": "all",
+  "officers": [
+    {
+      "role": "Vice President",
+      "name": "Dave Siegler",
+      "email": "circlemasters.fly.club@gmail.com"
+    }
+  ]
+}

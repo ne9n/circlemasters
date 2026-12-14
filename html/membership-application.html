@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Circle Masters Membership Application</title>
+<style>
+body { max-width: 760px; margin: 30px auto; padding: 0 24px; color: #172033; font: 16px/1.5 Arial, sans-serif; }
+h1, h2 { text-align: center; }
+.notice { padding: 12px; background: #f0f6fc; border-left: 4px solid #0066cc; }
+.field { margin: 18px 0; }
+.line { display: inline-block; min-width: 70%; border-bottom: 1px solid #333; }
+.wide-line { display: block; min-height: 28px; border-bottom: 1px solid #333; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.small { font-size: 0.9em; }
+@media print {
+  body { margin: 0; padding: 0; }
+  .no-print { display: none; }
+}
+</style>
+</head>
+<body>
+<h1>Circle Masters Flying Club</h1>
+<h2>Membership Application</h2>
+<p class="notice">Complete this form and return it to a club officer. Contact the club for current dues payment and submission instructions. The website currently lists annual dues as $30.</p>
+<div class="field">Name: <span class="line"></span></div>
+<div class="field">Street address: <span class="line"></span></div>
+<div class="columns">
+  <div class="field">City: <span class="line"></span></div>
+  <div class="field">State and ZIP: <span class="line"></span></div>
+</div>
+<div class="columns">
+  <div class="field">Email: <span class="line"></span></div>
+  <div class="field">Phone (optional): <span class="line"></span></div>
+</div>
+<div class="columns">
+  <div class="field">AMA number: <span class="line"></span></div>
+  <div class="field">AMA expiration date: <span class="line"></span></div>
+</div>
+<div class="field">Control-line interests or experience:</div>
+<div class="wide-line"></div>
+<div class="wide-line"></div>
+<div class="columns">
+  <div class="field">Applicant signature: <span class="line"></span></div>
+  <div class="field">Date: <span class="line"></span></div>
+</div>
+<p class="small">The information on this application is for club membership administration.</p>
+<p class="no-print"><button type="button" onclick="window.print()">Print or save as PDF</button></p>
+</body>
+</html>
