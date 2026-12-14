@@ -50,7 +50,7 @@ work in the action log below.
 
 ## Control Line Links & Plans
 
-- [x] Replace or repair the unavailable **Control Line Overview** video. -- it is there but thumnail is not reporting coprrectly , add this as well https://www.amaflightschool.org/getstarted/beginners-guide-control-line
+- [x] Remove the redundant **Control Line Overview** page. The [AMA Beginner's Guide](https://www.amaflightschool.org/getstarted/beginners-guide-control-line) remains under **Getting Started**.
 - [x] Repair the **Beginner Stunt Pattern** link, which currently returns a --   embed thaiut https://www.facebook.com/groups/163529308675622/posts/1301071608254714/
   403 Forbidden error.
 - [x] Correct the first Plans page link, **Tom's Building Tips**. It currently 
@@ -109,6 +109,8 @@ month. To restore any missing issue, the club needs to supply the original PDF.
 - Fixed all 85 page navigation menus, including newsletter archive paths;
   integrated the gallery grid, event archive links, and four video channels
   into Pictures & Videos.
+- Removed the redundant Control Line Overview page and its navigation entry;
+  the AMA beginner guide remains linked from Getting Started.
 - Added the downloadable membership application PDF and an internal
   KidVenture volunteer-portal placeholder. Reclassified the 2021 contest as
   an archive and removed its obsolete contact form.
