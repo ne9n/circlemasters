@@ -8,15 +8,15 @@
 <meta content="Control Line Model Airplane, Stunt, CL, U-Control, F2d, F2a, F2b,F2c AMA, milwaukee, Kidventure" name="keywords"/>
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link rel="stylesheet" href="./galleries/gallery.css"/>
 <style id="global-layout-styles">body { max-width: 1200px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }</style>
 <style>
 .wsite-header-section { min-height: 400px; display: flex; flex-direction: column; justify-content: flex-end; }
 .wsite-section-bg-image { background-size: cover; background-position: center; }
-.imageGallery { display: flex; flex-wrap: wrap; justify-content: center; width: 100%; gap: 10px; }
-.galleryImageHolder { height: auto !important; padding: 0 !important; width: 100% !important; }
-.galleryInnerImageHolder { position: relative !important; }
-.galleryImage { position: relative !important; top: auto !important; left: auto !important; width: 100% !important; max-width: 100%; display: block; margin: 0 auto; }
+.survey-banner { margin: 20px auto 0; padding: 32px 24px; background: #123b62; color: #fff; text-align: center; border-radius: 8px; font-family: sans-serif; }
+.survey-banner h1 { margin: 0 0 12px; font-size: clamp(1.7rem, 4vw, 2.5rem); }
+.survey-banner p { margin: 0 auto 20px; max-width: 700px; font-size: 1.15rem; line-height: 1.5; }
+.survey-banner a { display: inline-block; padding: 13px 24px; background: #fff; color: #123b62; border-radius: 5px; font-weight: bold; text-decoration: none; }
+.survey-banner a:hover, .survey-banner a:focus-visible { background: #e2efff; text-decoration: underline; }
 .breaking-news { margin: 20px auto 0; padding: 20px; border-left: 5px solid #0066cc; background: #f0f6fc; }
 .breaking-news h2 { margin: 0 0 10px; }
 .breaking-news ul { margin: 0; padding-left: 20px; }
@@ -81,11 +81,11 @@
 <div id="breaking-news-content" aria-live="polite">Loading breaking news...</div>
 <noscript>Enable JavaScript to see the latest news.</noscript>
 </section>
-<div class="gallery-container">
-<h1 style="text-align:center;">Club Photo Galleries</h1>
-<div id="galleries-grid" class="galleries-grid"></div>
-<p style="text-align:center;"><a class="gallery-link" href="./galleries/galleries.html">View the full gallery page</a></p>
-</div>
+<section class="survey-banner" aria-labelledby="survey-title">
+<h1 id="survey-title">2027 Wisconsin Control Line Championships</h1>
+<p>Help shape the contest! Share your interest and preferred date and event in our pilot survey.</p>
+<a href="https://docs.google.com/forms/d/1mZSqtYhrWFMJugDwp0tjOsgPY78SsmMBiOrcDVTmgfY/viewform">Take the Contest Survey</a>
+</section>
 </div>
 </div>
 <div class="footer-wrap">
@@ -94,10 +94,8 @@
 <div style="display:none"><span id="wsite-title">Circle Masters Flying club</span></div>
 <div id="customer-accounts-app"></div>
 <script src="./news.js"></script>
-<script src="./galleries/gallery.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  galleryManager.loadGalleries('./galleries/galleries-config.json', 'galleries-grid');
   var heroSlides = Array.from(document.querySelectorAll('.home-hero-slides img'));
   if (heroSlides.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var activeSlide = 0;

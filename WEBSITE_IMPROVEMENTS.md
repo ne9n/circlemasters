@@ -84,8 +84,8 @@ work in the action log below.
 
 ## Newsletter inventory
 
-The archive pages are present and their navigation and local PDF links now
-resolve. The repository has no standalone PDF for these months:
+The archive pages are present and their navigation and local PDF links resolve.
+The repository has no newsletter PDF with a valid PDF header for these months:
 
 - 2010: January-May, September
 - 2011: February, June
@@ -93,9 +93,10 @@ resolve. The repository has no standalone PDF for these months:
 - 2013: January-April
 - 2017: December
 - 2021: June-December
-- 2023: June (September-October is a combined issue)
-- 2024: June, August, November, December
-- 2025: July
+- 2022: January-December
+- 2023: January-December
+- 2024: January-December
+- 2025: January-May, July
 - 2026: February-July, September-December
 
 These are file gaps, not confirmation that a newsletter was published for each
@@ -111,6 +112,8 @@ month. To restore any missing issue, the club needs to supply the original PDF.
   into Pictures & Videos.
 - Removed the redundant Control Line Overview page and its navigation entry;
   the AMA beginner guide remains linked from Getting Started.
+- Removed 39 files incorrectly labeled as newsletter PDFs and their download
+  links. The 2022-2024 archive pages now explain that PDFs are unavailable.
 - Added the downloadable membership application PDF and an internal
   KidVenture volunteer-portal placeholder. Reclassified the 2021 contest as
   an archive and removed its obsolete contact form.
