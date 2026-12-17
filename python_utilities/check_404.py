@@ -28,9 +28,10 @@ time.sleep(1) # wait for server to start
 
 # Now crawl
 base_urls = [
-    "http://localhost:8000/2024-club-newsletters.html",
-    "http://localhost:8000/2025-2026-club-newsletters.html",
-    "http://localhost:8000/2023-club-newsletters.html"
+    "http://localhost:8000/newsletters/2024-club-newsletters.html",
+    "http://localhost:8000/newsletters/2025-club-newsletters.html",
+    "http://localhost:8000/newsletters/2026-club-newsletters.html",
+    "http://localhost:8000/newsletters/2023-club-newsletters.html"
 ]
 
 missing = []

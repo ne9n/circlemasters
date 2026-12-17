@@ -170,8 +170,9 @@
 - ✅ Club Meetings → club-meetings.html
 - ✅ Meetings → meetings.html
 
-**Newsletters (16 items - Complete Archive!):**
-- ✅ 2025-2026 Newsletters
+**Newsletters (17 items - Complete Archive!):**
+- ✅ 2026 Newsletter
+- ✅ 2025 Newsletter
 - ✅ 2024 Newsletter
 - ✅ 2023 Newsletter
 - ✅ 2022 Newsletter

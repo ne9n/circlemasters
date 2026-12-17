@@ -82,38 +82,40 @@ work in the action log below.
 - [x] Decide whether to remove **Dave's Blog** and **Chris's Blog**, then
   apply the decision.  -- remove 
 
-## Newsletter inventory
+## Newsletter inventory (2019 onward)
 
-The archive pages are present and their navigation and local PDF links resolve.
-The repository has no newsletter PDF with a valid PDF header for these months:
+Based on the PDFs currently in the reorganized archive:
 
-- 2010: January-May, September
-- 2011: February, June
-- 2012: March-December
-- 2013: January-April
-- 2017: December
-- 2021: June-December
-- 2022: January-December
-- 2023: January-December
-- 2024: January-December
-- 2025: January-May, July
-- 2026: February-July, September-December
+- 2019: No missing months; May also has an amendment.
+- 2020: No missing months.
+- 2021: June-December.
+- 2022: January-December.
+- 2023: January-August. One combined September-October issue is available, as
+  are November and December.
+- 2024: January-December.
+- 2025: January-May, July.
+- 2026: March-April, July.
 
-These are file gaps, not confirmation that a newsletter was published for each
-month. To restore any missing issue, the club needs to supply the original PDF.
+These are gaps in the files currently available, not confirmation that a
+newsletter was published for every month. To restore a missing issue, the club
+needs to supply the original PDF. Earlier years are omitted from this inventory.
 
 ## Action log
 
 - Added a six-photo, slow-fading homepage hero and replaced the unrelated
   Lisbon 2013 gallery thumbnail. The full-gallery link is unchanged per the
   latest instruction.
-- Fixed all 85 page navigation menus, including newsletter archive paths;
+- Updated site navigation menus, including newsletter archive paths;
   integrated the gallery grid, event archive links, and four video channels
   into Pictures & Videos.
 - Removed the redundant Control Line Overview page and its navigation entry;
   the AMA beginner guide remains linked from Getting Started.
 - Removed 39 files incorrectly labeled as newsletter PDFs and their download
-  links. The 2022-2024 archive pages now explain that PDFs are unavailable.
+  links. The 2022 and 2024 archive pages show missing-month placeholders;
+  2023 links its combined September-October issue and other available PDFs.
+- Split the combined 2025-2026 archive into separate 2025 and 2026 pages,
+  updated newsletter navigation and link-checker targets, and kept placeholders
+  for months without archived PDFs.
 - Added the downloadable membership application PDF and an internal
   KidVenture volunteer-portal placeholder. Reclassified the 2021 contest as
   an archive and removed its obsolete contact form.
