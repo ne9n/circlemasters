@@ -26,6 +26,7 @@ hierarchy = [
     ("Home", "./", []),
     ("Club Info", "#", [
         ("About the Club", "./about-the-club.html"),
+        ("Club Calendar", "./club-calendar.html"),
         ("Membership & Contact", "./membership-and-contact-information.html"),
         ("Administration", "./administration.html"),
         ("Awards", "./awards.html"),
